@@ -20,6 +20,12 @@ A bunch of Python scripts I use for managing files. Nothing fancy, just tools th
 - **symlink_finder.py** - Find symbolic links
 - **video_metadata_renamer.py** - Rename videos using metadata
 
+### PDF & Document Tools
+
+- **pdf_merger.py** - Combine multiple PDFs into one
+- **pdf_splitter.py** - Split a PDF into pages or extract page ranges
+- **markdown_table_generator.py** - Convert CSV to Markdown tables
+
 ## Usage
 
 Each script is standalone. Run with `--help` to see options:
@@ -32,4 +38,9 @@ python duplicate_finder.py ~/Downloads
 
 ## Requirements
 
-Python 3.6+ and nothing else. All standard library.
+Python 3.6+ for most scripts.
+
+PDF tools need pypdf:
+```
+pip install pypdf
+```
